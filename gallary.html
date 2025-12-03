@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Test Site - Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #222; color: #fff; padding: 1rem; text-align: center; }
+        nav { background: #333; text-align: center; }
+        nav a {
+            color: #fff;
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+        }
+        nav a:hover { background: #555; }
+        main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+        .box {
+            border: 1px solid #ddd;
+            padding: 2rem 1rem;
+            text-align: center;
+            border-radius: 4px;
+        }
+        footer { text-align: center; padding: 1rem; background: #f4f4f4; margin-top: 2rem; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Gallery</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+    <h2>Placeholder Gallery</h2>
+    <p>
+        This is a simple gallery layout. You can replace these boxes with real images later.
+    </p>
+
+    <div class="grid">
+        <div class="box">Image 1</div>
+        <div class="box">Image 2</div>
+        <div class="box">Image 3</div>
+        <div class="box">Image 4</div>
+        <div class="box">Image 5</div>
+        <div class="box">Image 6</div>
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 My Test Site
+</footer>
+</body>
+</html>
